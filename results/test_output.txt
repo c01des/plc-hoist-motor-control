@@ -1,0 +1,35 @@
+Output of: python -m pytest -v (Python 3.14, Windows 10)
+
+test_hoist.py::test_start_up_goes_to_waiting_step PASSED
+test_hoist.py::test_cabin_goes_to_called_floor[0-1-CM] PASSED
+test_hoist.py::test_cabin_goes_to_called_floor[0-2-CM] PASSED
+test_hoist.py::test_cabin_goes_to_called_floor[1-2-CM] PASSED
+test_hoist.py::test_cabin_goes_to_called_floor[2-1-CD] PASSED
+test_hoist.py::test_cabin_goes_to_called_floor[2-0-CD] PASSED
+test_hoist.py::test_cabin_goes_to_called_floor[1-0-CD] PASSED
+test_hoist.py::test_call_to_current_floor_does_nothing PASSED
+test_hoist.py::test_two_calls_at_once_are_ignored PASSED
+test_hoist.py::test_call_during_travel_is_not_stored PASSED
+test_hoist.py::test_cabin_between_floors_at_start_up_waits PASSED
+test_hoist.py::test_random_operation_is_safe PASSED
+test_motor_starter.py::test_start_direction_1_and_hold[motor_starter.st] PASSED
+test_motor_starter.py::test_start_direction_1_and_hold[motor_starter_timed.st] PASSED
+test_motor_starter.py::test_start_direction_2[motor_starter.st] PASSED
+test_motor_starter.py::test_start_direction_2[motor_starter_timed.st] PASSED
+test_motor_starter.py::test_stop_has_priority[motor_starter.st] PASSED
+test_motor_starter.py::test_stop_has_priority[motor_starter_timed.st] PASSED
+test_motor_starter.py::test_both_start_buttons_together_do_nothing[motor_starter.st] PASSED
+test_motor_starter.py::test_both_start_buttons_together_do_nothing[motor_starter_timed.st] PASSED
+test_motor_starter.py::test_direct_reversal_is_blocked[motor_starter.st] PASSED
+test_motor_starter.py::test_direct_reversal_is_blocked[motor_starter_timed.st] PASSED
+test_motor_starter.py::test_operation_1_restarts_right_after_stop PASSED
+test_motor_starter.py::test_operation_2_waits_5_seconds_after_stop PASSED
+test_motor_starter.py::test_random_buttons_never_close_both_contactors[motor_starter.st] PASSED
+test_motor_starter.py::test_random_buttons_never_close_both_contactors[motor_starter_timed.st] PASSED
+test_st_runner.py::test_boolean_operators_and_precedence PASSED
+test_st_runner.py::test_if_elsif_else PASSED
+test_st_runner.py::test_initial_values PASSED
+test_st_runner.py::test_ton_timer PASSED
+test_st_runner.py::test_unsupported_syntax_is_rejected PASSED
+test_st_runner.py::test_unknown_input_is_rejected PASSED
+============================= 32 passed ==============================
